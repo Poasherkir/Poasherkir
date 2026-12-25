@@ -1,0 +1,15 @@
+The sounds of the house.
+
+Recordings (fire, clock, birds, crickets, owl, wind, trees, river, drops, rain, thunder, cat,
+paper, typewriter, wind chimes, vinyl): edited and mixed from the collection of the Moodist
+project, https://github.com/remvze/moodist - Creative Commons Zero (CC0) or the Pixabay Content
+License, https://pixabay.com/service/license-summary/
+
+Piano: Salamander Grand Piano by Alexander Holm (CC BY 3.0), through tonejs-instrument-piano-mp3.
+Music box, strings, flute, violin, bass and the plucked strings of the oud: FluidR3 GM by Frank
+Wen (MIT), through https://github.com/gleitz/midi-js-soundfonts
+
+Music, all in the public domain, arranged and rendered for this house: Beethoven, Fur Elise (1810);
+Satie, Gymnopedie No. 1 (1888); Strauss, The Blue Danube (1866); Brahms, Lullaby (1868).
+
+Knocks, steps, doors, bells, cups and the wax seal were made for this house.
